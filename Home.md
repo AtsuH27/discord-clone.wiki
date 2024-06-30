@@ -1,6 +1,7 @@
 # コミットル―ル
 
-feat : ”ブランチ名”
+feat/issue番号-"ブランチ名"
+feat : ”コメント”
 githubにてマージする。
 
 ## rebase　手順
